@@ -37,7 +37,7 @@ a{
 header{
     width: 100%;
     height: 515px;
-    background: url(/conecer-3/conecer-3/conecer-2/conecer/img/b8415da8c3484e481d0d5e20e5de551d8fd0f54a.png);
+    background: url(../img/b8415da8c3484e481d0d5e20e5de551d8fd0f54a.png);
     background-size: 100% 100%;
     display: flex;
     flex-direction: row;
